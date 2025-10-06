@@ -1,0 +1,60 @@
+//IF1LTN0C JOB (1,90266,MMP),                                          *
+//      'SORT TESTD GSDB A02',                                         *
+//      REGION=4M,                                                     *
+//      NOTIFY=&SYSUID
+//*
+//SEARCH1 EXEC PGM=ISRSUPC,
+//             PARM=(SRCHCMP,'FINDALL FMSTOP NOPRTCC SDUPM XREF')
+//NEWDD    DD DISP=SHR,DSN=SW.ENDV.SYC.PROD.PAMM.JOB
+//OUTDD    DD SYSOUT=*
+//SYSIN    DD *
+ CMPCOLM  1:72
+ DPLINE   '//*',1
+ DPLINE   '*',1
+ DPLINE   ' JOB '
+ DPLINE   'CNTLCARD'
+ DPLINE   'PROD.CHECKPT'
+ DPLINE   'PROD.RESTART'
+ LPSFV    10
+   SRCHFOR      'PA0068A1'
+   SRCHFOR      'PA0068A2'
+   SRCHFOR      'PA0068A3'
+   SRCHFOR      'PA0068DF'
+   SRCHFOR      'PA0068F0'
+   SRCHFOR      'PA0068H7'
+   SRCHFOR      'PA0068LK'
+   SRCHFOR      'PA0068L1'
+   SRCHFOR      'PA0068L4'
+   SRCHFOR      'PA0068X7'
+   SRCHFOR      'PA006843'
+   SRCHFOR      'PA006844'
+   SRCHFOR      'PA006846'
+   SRCHFOR      'PA006853'
+   SRCHFOR      'PA006854'
+   SRCHFOR      'PA006855'
+   SRCHFOR      'PA006857'
+   SRCHFOR      'PA006858'
+   SRCHFOR      'PA006859'
+   SRCHFOR      'PA006860'
+   SRCHFOR      'PA006861'
+   SRCHFOR      'PA006862'
+   SRCHFOR      'PA006863'
+   SRCHFOR      'PA006864'
+   SRCHFOR      'PA006865'
+   SRCHFOR      'PA006866'
+   SRCHFOR      'PA006867'
+   SRCHFOR      'PA006868'
+   SRCHFOR      'PA0088I1'
+   SRCHFOR      'PA0088I2'
+   SRCHFOR      'PA0088I5'
+   SRCHFOR      'PA0088I6'
+   SRCHFOR      'PA008899'
+   SRCHFOR      'PA008599'
+   SRCHFOR      'PA0090S1'
+   SRCHFOR      'PA009099'
+   SRCHFOR      'PA0090CA'
+   SRCHFOR      'PA009098'
+   SRCHFOR      'PA009009'
+   SRCHFOR      'PA0085D1'
+   SRCHFOR      'PA0085H1'
+

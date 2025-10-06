@@ -1,0 +1,88 @@
+//IF1L0K62 JOB (1,90269),'FM MGR replace',                              00010000
+//             MSGCLASS=9,NOTIFY=&SYSUID,REGION=4M                      00020000
+//*                                                                     00030000
+//FILEMGR1 EXEC PGM=FMNMAIN                                             00040000
+//SYSPRINT DD SYSOUT=*                                                  00050000
+//SYSOUT   DD SYSOUT=*                                                  00060000
+//FMNTSPRT DD SYSOUT=*                                                  00070000
+//SYSTERM  DD SYSOUT=*                                                  00080000
+//SYSIN    DD *                                                         00090000
+$$FILEM SET HEADERPG=YES,PAGESIZE=60,DATAHDR=YES                        00100000
+$$FILEM SET WIDEPRT=NO,PRTTRANS=ON                                      00110000
+$$FILEM FCH ,                                                           00120000
+$$FILEM MEMBER=*,                                                       00130000
+$$FILEM PACK=ASIS,                                                      00140000
+$$FILEM JCL=YES,                                                        00150000
+$$FILEM DSNIN=PA.TEST.PA0068.NAPSL.PRD.JOB.MOM                          00160000
+C 'ford-75ce9f4f689301cb81ddd813' 'ford-c8ccfb02dc7f11f2903daed6'       00170001
+/+                                                                      00180000
+//*                                                                     00190000
+//*                                                                     00200000
+//FILEMGR1 EXEC PGM=FMNMAIN                                             00210000
+//SYSPRINT DD SYSOUT=*                                                  00220000
+//SYSOUT   DD SYSOUT=*                                                  00230000
+//FMNTSPRT DD SYSOUT=*                                                  00240000
+//SYSTERM  DD SYSOUT=*                                                  00250000
+//SYSIN    DD *                                                         00260000
+$$FILEM SET HEADERPG=YES,PAGESIZE=60,DATAHDR=YES                        00270000
+$$FILEM SET WIDEPRT=NO,PRTTRANS=ON                                      00280000
+$$FILEM FCH ,                                                           00290000
+$$FILEM MEMBER=*,                                                       00300000
+$$FILEM PACK=ASIS,                                                      00310000
+$$FILEM JCL=YES,                                                        00320000
+$$FILEM DSNIN=PA.TEST.PA0068.NAPSL.PRD.JOB.MOM                          00330000
+C '//napsl-preprod-app-bucket/' '//napsl-prod-app-bucket/'              00340000
+/+                                                                      00350000
+//*                                                                     00360000
+//*                                                                     00370000
+//FILEMGR1 EXEC PGM=FMNMAIN                                             00380000
+//SYSPRINT DD SYSOUT=*                                                  00390000
+//SYSOUT   DD SYSOUT=*                                                  00400000
+//FMNTSPRT DD SYSOUT=*                                                  00410000
+//SYSTERM  DD SYSOUT=*                                                  00420000
+//SYSIN    DD *                                                         00430000
+$$FILEM SET HEADERPG=YES,PAGESIZE=60,DATAHDR=YES                        00440000
+$$FILEM SET WIDEPRT=NO,PRTTRANS=ON                                      00450000
+$$FILEM FCH ,                                                           00460000
+$$FILEM MEMBER=*,                                                       00470000
+$$FILEM PACK=ASIS,                                                      00480000
+$$FILEM JCL=YES,                                                        00490000
+$$FILEM DSNIN=PA.TEST.PA0068.NAPSL.PRD.JOB.MOM                          00500000
+C 'PA.TEST.GPW.UAT' 'PA.TEST.GPW.PRD'                                   00510000
+/+                                                                      00520000
+//*                                                                     00530000
+//*                                                                     00540000
+//FILEMGR1 EXEC PGM=FMNMAIN                                             00550000
+//SYSPRINT DD SYSOUT=*                                                  00560000
+//SYSOUT   DD SYSOUT=*                                                  00570000
+//FMNTSPRT DD SYSOUT=*                                                  00580000
+//SYSTERM  DD SYSOUT=*                                                  00590000
+//SYSIN    DD *                                                         00600000
+$$FILEM SET HEADERPG=YES,PAGESIZE=60,DATAHDR=YES                        00610000
+$$FILEM SET WIDEPRT=NO,PRTTRANS=ON                                      00620000
+$$FILEM FCH ,                                                           00630000
+$$FILEM MEMBER=*,                                                       00640000
+$$FILEM PACK=ASIS,                                                      00650000
+$$FILEM JCL=YES,                                                        00660000
+$$FILEM DSNIN=PA.TEST.PA0068.NAPSL.PRD.JOB.MOM                          00670000
+C 'GCPLOGPP' 'NAPSLGCP'                                                 00680002
+/+                                                                      00690000
+//*                                                                     00700000
+//*                                                                     00710000
+//FILEMGR1 EXEC PGM=FMNMAIN                                             00720000
+//SYSPRINT DD SYSOUT=*                                                  00730000
+//SYSOUT   DD SYSOUT=*                                                  00740000
+//FMNTSPRT DD SYSOUT=*                                                  00750000
+//SYSTERM  DD SYSOUT=*                                                  00760000
+//SYSIN    DD *                                                         00770000
+$$FILEM SET HEADERPG=YES,PAGESIZE=60,DATAHDR=YES                        00780000
+$$FILEM SET WIDEPRT=NO,PRTTRANS=ON                                      00790000
+$$FILEM FCH ,                                                           00800000
+$$FILEM MEMBER=*,                                                       00810000
+$$FILEM PACK=ASIS,                                                      00820000
+$$FILEM JCL=YES,                                                        00830000
+$$FILEM DSNIN=PA.TEST.PA0068.NAPSL.PRD.JOB.MOM                          00840000
+C 'SW.ENDV.SYC.TEST4.PAMM.BASE.CPY' 'SW.ENDV.SYC.PROD.PAMM.CPY'         00850000
+/+                                                                      00860000
+//*                                                                     00870000
+

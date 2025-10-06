@@ -1,0 +1,27 @@
+/* REXX */
+ADDRESS TSO
+LIB = 'IF1LTN0.DECOM.PDS'
+LO  = 'IF1LTN0.TEST.PS'
+SS = 'SW.CHGMAN.PAMM.PROD.TER'
+A = OUTTRAP('MEM.')
+"LISTDS '"LIB"' MEMBERS"
+    DO I = 7 TO MEM.0
+        MEMBER = STRIP(MEM.I)
+        LM = LIB³³'('³³MEMBER³³')'
+        "ALLOC FI(INMEM) DA('"LM"') SHR REU"
+        "EXECIO * DISKR INMEM (FINIS STEM MEMBERLINES."
+        "FREE FI(INMEM)"
+        DROP OUT.
+        K = 1
+         DO J = 1 TO MEMBERLINES.0
+            IF POS(SS,MEMBERLINES.J) > 0 & POS('//*',MEMBERLINES.J) = 0
+            THEN DO
+             OUT.K = MEMBER ³³' - '³³ MEMBERLINES.J
+             K = K + 1
+            END
+         END
+        ADDRESS TSO
+        "ALLOC FI(OUMEM) DA('"LO"') MOD"
+        "EXECIO * DISKW OUMEM (STEM OUT. FINIS"
+    END
+
